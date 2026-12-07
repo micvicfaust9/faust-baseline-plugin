@@ -1,0 +1,58 @@
+{
+  "derfaust-codex-1.json": {
+    "bytes": 78800,
+    "sha256": "d23a56de70f86fcc5fe1476b3742880657340a0e591d49b46b6f64bf017e4879"
+  },
+  "derfaust-legend-1.json": {
+    "bytes": 19398,
+    "sha256": "dc652a843e8e0feb1dae85b23b560ebd2bc5e0510ffee0d39ffb803835b28b3d"
+  },
+  "faust-baseline-core.json": {
+    "bytes": 103028,
+    "sha256": "f15f22ed717960fcd7712d23e638689d0db590aaa0b159c986bd3e926820fc7f"
+  },
+  "faust-baseline-level-ground.md": {
+    "bytes": 65596,
+    "sha256": "7e1f51897ac6f8d706db81943fdff2d4492bc80f946eadef364db84688c59e14"
+  },
+  "faust-baseline-master-manifest.json": {
+    "bytes": 35952,
+    "sha256": "d3ac2925f1d159fa3c35838f33e4a939792b9a32a2451fd06d6ef0eb152da0ba"
+  },
+  "faust-baseline-provision.json": {
+    "bytes": 17099,
+    "sha256": "5885d28456e4b07b34f08049cfe157738a94e1deb680736a0a17418b00f23f50"
+  },
+  "faust-baseline-sps.json": {
+    "bytes": 24702,
+    "sha256": "31e546cc7bca811a7aa5354f0f07f0521f6e4827572188c448a8ece497a5822d"
+  },
+  "faust-conduct-template.json": {
+    "bytes": 8664,
+    "sha256": "39c2b3c37b58911f90148f93c2dd7dac80ac23a668d2154b6aa5f6f794381937"
+  },
+  "faust-open.py": {
+    "bytes": 5932,
+    "sha256": "1a1e23d8d3642e164c28e9db5b622349d23e03ac5bbbfff1cb55773fc0bc72a0"
+  },
+  "faust-score.py": {
+    "bytes": 8001,
+    "sha256": "58843385fac0cdb0b510535b16f232175ad78910cd41a863ee52e7d745a1a4b5"
+  },
+  "proposed/operational-layer.json": {
+    "bytes": 9297,
+    "sha256": "32bfb0baba9de5152e47285a27a39d30801908545537a97dd6b1a03bafcc9049"
+  },
+  "proposed/README.md": {
+    "bytes": 2499,
+    "sha256": "ac3c0905bfe85bb9a568100a5328eb2d329409617458532c96835bff6129b9df"
+  },
+  "proposed/verify.py": {
+    "bytes": 707,
+    "sha256": "69615e4878624c24af42d5298525a678169630dff372d3f629b27ff359a78fb9"
+  },
+  "RATIFICATION.json": {
+    "bytes": 907,
+    "sha256": "1e0f7dcbba99cd4db8db5df744ff3f82c15eb53166513377e44a8a14b627703d"
+  }
+}

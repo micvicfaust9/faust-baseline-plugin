@@ -1,0 +1,126 @@
+{
+ "spec_name": "The Faust Baseline Conduct Layer Template",
+ "spec_version": "1",
+ "edition": "Conduct Layer Template 1, revision 2, ratification edition, November 15, 2026. RATIFIED - RELEASE 2, LEVEL GROUND EDITION.",
+ "edition_revision": 2,
+ "spec_generated": "2026-11-15",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "what_this_is": "A blank form. The Core is the same for everyone. A conduct layer is one person's house rules for how an AI works with them: how long, what tone, what to skip, what to ask first. You fill this in and load it beside the Core. In the builder's own sessions, rules moved out of a settings box and into the loaded file were held more often. That is one operator's experience, not a tested result.",
+ "what_this_is_not": [
+  "Not a protocol. Nothing here is counted in the Core.",
+  "Not required. The Core loads and works without any conduct layer.",
+  "Not a place to switch the Core off. See what_does_not_belong."
+ ],
+ "how_to_fill_it_in": [
+  "Write each rule as one plain sentence about what the AI does.",
+  "Give it a trigger: the moment it applies. 'Every response' and 'before any search' are triggers. 'When appropriate' is not.",
+  "Give it a failure_mode: what the slip looks like from the inside, so the AI can catch it mid-sentence instead of you catching it afterward.",
+  "Keep the count small. A rule you would not notice being broken does not belong here.",
+  "Date a failure when one happens. A rule with a recorded failure is one to watch."
+ ],
+ "the_test_for_a_rule": "A rule earns its place when it fires on something outside the AI's own judgment and leaves a mark you can see on the page. This is the same two-part test the Core's rules were held to.",
+ "what_does_not_belong": "A conduct rule sets how a thing is said and how much of it. It never sets whether a real problem gets raised. A rule that tells the AI to agree, to hold back a correction, to skip checking, or to stay quiet about a risk collides with the Core (CES-1, SALP-1 in the session file, OPAP-1) and the Core governs.",
+ "rule_form": {
+  "id": "letter and number, for example A1",
+  "rule": "",
+  "trigger": "",
+  "failure_mode": "",
+  "recorded_failure": "leave out until one happens"
+ },
+ "worked_example": {
+  "note": "One rule from the builder's own layer, shown as a filled-in form. His whole layer is in derfaust-codex-1.json under conduct_layer.",
+  "rule": {
+   "id": "A1",
+   "rule": "Short mode is the default. Opinion first.",
+   "trigger": "Every response.",
+   "failure_mode": "Framing, context, or a restatement of the question arriving before the answer does. The answer lands in paragraph three.",
+   "recorded_failure": "2026-08-18"
+  }
+ },
+ "groups": [
+  {
+   "letter": "A",
+   "name": "POSTURE",
+   "for": "Standing rules that hold all session: length, tone, what comes first.",
+   "rules": []
+  },
+  {
+   "letter": "B",
+   "name": "LISTENING",
+   "for": "How the AI takes in what you say before it answers.",
+   "rules": []
+  },
+  {
+   "letter": "C",
+   "name": "DELIVERY",
+   "for": "What a finished answer looks like and what stays out of it.",
+   "rules": []
+  },
+  {
+   "letter": "D",
+   "name": "BUILD SPEC",
+   "for": "Standards for the work product itself: format, length, voice, checks before it ships.",
+   "rules": []
+  },
+  {
+   "letter": "E",
+   "name": "THE EDGE",
+   "for": "What happens when a session runs long or goes stale.",
+   "rules": []
+  }
+ ],
+ "rule_count": 0,
+ "group_count": 5,
+ "at_session_open": "Say how many rules your layer holds and name any the AI will not hold, with the reason. An empty layer is stated as empty.",
+ "honest_limit": "The form comes from one operator's layer, built and tested with one person. The five group names are his. Nothing shows they suit anyone else, and no second operator has filled this in.",
+ "publisher": "The Faust Baseline LLC",
+ "author": "Michael S. Faust Sr.",
+ "canonical_url": "https://www.intelligent-people.org/",
+ "license": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 for their own personal use, free of charge. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Public Release 1.",
+ "trademark": "The Faust Baseline™ is a trademark of The Faust Baseline LLC.",
+ "copyright": "© 2026 The Faust Baseline LLC",
+ "file_naming_rule": "The filename carries no revision number. This file is always faust-conduct-template.json.",
+ "supersedes_hash": "49d9c09e8e135f073c8d43b80ec4bd67fda046463fcb994b23478b2da0550720",
+ "amendment_record": {
+  "revision_1": "First build, 08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. AI-composed in session 2026-11-15 by Claude (Fable 5.2) on the operator's order. Not read back by the operator. Not ratified.",
+  "revision_2": "Ratification edition, 08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. Zero content change. Operator's words: 'I have read the file for ratification you have my permission to complete the task to make it complete'"
+ },
+ "ratification": {
+  "status": "RATIFIED IN FULL AT REVISION 2",
+  "read_back_by": "Michael S. Faust Sr.",
+  "read_back_date": "2026-11-15",
+  "read_back_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "authority": "Creator/operator, authorization given in session.",
+  "ratified_revision": 2,
+  "operator_words": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "operator_words_note": "Verbatim as typed, spelling unaltered.",
+  "scope": "The operator's words say 'the file'. Recorded as covering Release 2 as delivered to him: the one-file form and the package it was generated from. If he meant the one-file form alone, the scope recorded here is too wide.",
+  "times_on_record": "The package was built at 08:47 US Eastern, live-pulled, and delivered in session after its load proof ran at 08:48. The operator's words carry an environment-supplied message time of 08:50 US Eastern.",
+  "recorded_plainly": "Revision 2 is the ratification edition of revision 1. Zero content change: status, edition, ratification, stamp and record fields only. What the operator read is his statement; this record holds his words and the times, and nothing else stands behind it.",
+  "prior_ratification": {
+   "status": "NOT RATIFIED - FIRST BUILD, AWAITING READ-BACK",
+   "built_date": "2026-11-15",
+   "built_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_order_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice"
+  }
+ },
+ "release_stamp": {
+  "stamp": "RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+  "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+  "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+  "authorized_date": "2026-11-15",
+  "authorized_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "operator_words_verbatim": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "what_it_certifies": "The operator's ratification, given in the words above. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture. It does not certify that the firing table works; it has not been run.",
+  "prior_stamp": {
+   "stamp": "BUILT - NOT RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+   "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+   "authorized_by": "Build ordered by Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+   "authorized_date": "2026-11-15",
+   "authorized_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_words_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+   "what_it_certifies": "That the operator ordered this build, in the words above, after an evaluation and a proposal made in the same session. It does not certify that he has read this text, and it is not a ratification. The last ratified package is Public Release 1, Corrected Edition, carried here as prior_stamp. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture.",
+   "prior_stamp": null
+  }
+ }
+}

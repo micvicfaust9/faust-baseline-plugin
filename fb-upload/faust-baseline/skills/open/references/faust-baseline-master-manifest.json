@@ -1,0 +1,520 @@
+{
+  "manifest_name": "The Faust Baseline Master Manifest",
+  "manifest_version": "1",
+  "manifest_revision": 20,
+  "generated": "2026-12-06",
+  "generated_time_source": "05:06 US Eastern, platform clock (timeapi.io unavailable: HTTP 502 Bad Gateway).",
+  "package_name": "The Faust Baseline, Release 2.4 - Level Ground Edition",
+  "package_status": "RELEASE 2.4, LEVEL GROUND EDITION. Conduct rule D7 (hot-topic order) ratified 2026-12-06 (Codex r14). Core r19 unchanged.",
+  "release_stamp": {
+    "stamp": "RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+    "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+    "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+    "authorized_date": "2026-11-15",
+    "authorized_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "I have read the file for ratification you have my permission to complete the task to make it complete",
+    "what_it_certifies": "The operator's ratification, given in the words above. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture. It does not certify that the firing table works; it has not been run.",
+    "prior_stamp": {
+      "stamp": "BUILT - NOT RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+      "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+      "authorized_by": "Build ordered by Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+      "authorized_date": "2026-11-15",
+      "authorized_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+      "operator_words_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+      "what_it_certifies": "That the operator ordered this build. It is not a ratification and does not certify that he has read the new text. It does not certify that any AI loading the files will follow them; the rules are chosen conduct, not self-enforcing architecture.",
+      "prior_stamp": {
+        "stamp": "RATIFIED - PUBLIC RELEASE 1, CORRECTED EDITION",
+        "package": "The Faust Baseline, Public Release 1 - Corrected Edition",
+        "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+        "authorized_date": "2026-10-27",
+        "authorized_time": "04:13 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+        "operator_words_verbatim": "I saw what yo amended and agree with your corrections you have my permission to proceed to your next step",
+        "what_it_certifies": "This file is a finished, ratified working copy released under the operator's authorization. It certifies the operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture.",
+        "prior_stamp": {
+          "stamp": "RATIFIED - PUBLIC RELEASE 1 - DONE AND READY",
+          "package": "The Faust Baseline, Public Release 1",
+          "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+          "authorized_date": "2026-09-21",
+          "authorized_time": "09:32 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+          "operator_words_verbatim": "I tell you what I have so many redraft I can't tell one from the other so I am telling you now I have read all those upgrades twice if not more so as far as I am concerned everything you mentioned is done ratified clean and ready I want you to make clean working finishe ratified  copies of all of them and put them in a zip file or some form they all can be upload as one jester for the ease of the client rename it what you want and put a stamp on it done ready for the public or anyone else who needs it. auhorized by me Michael S Faust nSr.",
+          "what_it_certifies": "This file is a finished, ratified working copy released for public use under the operator's written authorization. It certifies the operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture."
+        }
+      }
+    }
+  },
+  "governing_rule": "The manifest identifies what is loaded and how the files relate. It is an index and load contract, not a protocol, rule, provision standard, ratification instrument, or substitute for any listed artifact.",
+  "load_sequence": [
+    {
+      "order": 1,
+      "key": "core",
+      "role": "Public/portable governance of claims, evidence, reasoning, boundaries, verification, and observable output marks."
+    },
+    {
+      "order": 2,
+      "key": "codex",
+      "role": "Operator/session governance of posture, drift, coherence, enforcement, handoff, saturation, and conduct."
+    },
+    {
+      "order": 3,
+      "key": "legend",
+      "role": "Downstream terrain key for interpreting operator/session marks. Carries no protocol, rule, seat, or count."
+    },
+    {
+      "order": 4,
+      "key": "sps",
+      "role": "Platform/operator-facing Scope Provision Standard. Carries no AI protocol or seat and does not alter Core or Codex counts."
+    },
+    {
+      "order": 5,
+      "key": "provision",
+      "role": "Builder-facing index of the provision standards. Carries no AI protocol or seat. Partial: three standards by name only."
+    },
+    {
+      "order": 6,
+      "key": "conduct_template",
+      "role": "Blank conduct-layer form for an operator other than the builder. Carries no rule until someone writes one."
+    },
+    {
+      "order": 7,
+      "key": "operational_layer",
+      "role": "Additive operational layer LG-01..LG-08 and LG-P1..LG-P2. Each rule maps to existing protocols and carries a trigger, observable evidence, an independent test and a failure condition. Replaces nothing; Core and platform requirements keep precedence."
+    }
+  ],
+  "artifacts": {
+    "core": {
+      "load_order": 1,
+      "filename": "faust-baseline-core.json",
+      "sha256": "f15f22ed717960fcd7712d23e638689d0db590aaa0b159c986bd3e926820fc7f",
+      "bytes": 103028,
+      "edition": "The Faust Baseline Core 1.0, revision 19, evidence ladder wiring edition, December 2, 2026. RATIFIED - RELEASE 2.3, LEVEL GROUND EDITION. ELP-1 ratified 2026-12-02; firing-table row added on operator order the same day.",
+      "edition_revision": 19,
+      "supersedes_hash": "1ce0c8bdd798f00013d9de1c403edaa81d79cb97dfd6f2e826e4c8d5bd8c3e2e"
+    },
+    "codex": {
+      "load_order": 2,
+      "filename": "derfaust-codex-1.json",
+      "sha256": "d23a56de70f86fcc5fe1476b3742880657340a0e591d49b46b6f64bf017e4879",
+      "bytes": 78800,
+      "edition": "DerFaust Codex-1, revision 14, hot-topic order edition, December 6, 2026. The operator working file. RELEASE 2.4, LEVEL GROUND EDITION. Conduct rule D7 (hot-topic order) seated on operator ratification 2026-12-06.",
+      "edition_revision": 14,
+      "supersedes_hash": "5cd05b0754631bce438911c376bf7d285669728e23d44df399d79abe55cd3144"
+    },
+    "legend": {
+      "load_order": 3,
+      "filename": "derfaust-legend-1.json",
+      "sha256": "dc652a843e8e0feb1dae85b23b560ebd2bc5e0510ffee0d39ffb803835b28b3d",
+      "bytes": 19398,
+      "edition": "DerFaust Legend-1, revision 5, license edition, October 31, 2026. RATIFIED - PUBLIC RELEASE 1, CORRECTED EDITION. Carried byte for byte from Public Release 1, Corrected Edition; not rebuilt.",
+      "edition_revision": 5,
+      "supersedes_hash": "d6beee21d951f295aab20239e232f109a9055862cb8f559c067ce2178f85cfdc"
+    },
+    "sps": {
+      "load_order": 4,
+      "filename": "faust-baseline-sps.json",
+      "sha256": "31e546cc7bca811a7aa5354f0f07f0521f6e4827572188c448a8ece497a5822d",
+      "bytes": 24702,
+      "edition": "Scope Provision Standard 1, revision 10, still-undone sort edition, November 29, 2026. RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29. Standalone by operator ruling.",
+      "edition_revision": 10,
+      "supersedes_hash": "9b686ff45b607672f3f69f8446c99cba0064d3cb53e9ac10170897f939c9baea"
+    },
+    "provision": {
+      "load_order": 5,
+      "filename": "faust-baseline-provision.json",
+      "sha256": "5885d28456e4b07b34f08049cfe157738a94e1deb680736a0a17418b00f23f50",
+      "bytes": 17099,
+      "edition": "The Faust Provision Standard 1, revision 4, still-undone sort edition, November 29, 2026. RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29.",
+      "edition_revision": 4,
+      "supersedes_hash": "ddb55a0deb0a10b3f8fc1fcf1aaebc79e91a79dcea984b691cbd7bc178deeeaa"
+    },
+    "conduct_template": {
+      "load_order": 6,
+      "filename": "faust-conduct-template.json",
+      "sha256": "39c2b3c37b58911f90148f93c2dd7dac80ac23a668d2154b6aa5f6f794381937",
+      "bytes": 8664,
+      "edition": "Conduct Layer Template 1, revision 2, ratification edition, November 15, 2026. RATIFIED - RELEASE 2, LEVEL GROUND EDITION.",
+      "edition_revision": 2,
+      "supersedes_hash": "49d9c09e8e135f073c8d43b80ec4bd67fda046463fcb994b23478b2da0550720"
+    },
+    "operational_layer": {
+      "load_order": 7,
+      "filename": "proposed/operational-layer.json",
+      "sha256": "32bfb0baba9de5152e47285a27a39d30801908545537a97dd6b1a03bafcc9049",
+      "bytes": 9297,
+      "edition": "Level Ground operational improvement layer, Level Ground 2.1, ratified 2026-11-25.",
+      "base_manifest_sha256": "6813d5b66d2ffc0e21f7e06a21ec35b40547923fcdb1143d75c04350fe43e3d4",
+      "drafted_by": "ChatGPT, from a cold 'improve it' run on faust-baseline-r2-level-ground.zip, 2026-11-25. Operator ratified.",
+      "supersedes_hash": "fb8f505597992ba60c8307ea7c62e03337930ec54d18cc9d01a43583322e524a"
+    }
+  },
+  "authority_and_relationships": {
+    "core_codex": "Where Core and Codex touch the same matter, the Core governs the claim and the Codex governs the conduct.",
+    "legend": "Downstream of Core and Codex; interpretive only. It cannot change either sibling file.",
+    "sps": "Provision-side requirement addressed to an operator/builder. Not enforceable by the AI and cannot add a Core or Codex seat by being loaded.",
+    "external_precedence": "This package operates only within the authority available to the session and remains subordinate to controlling platform/system/developer requirements.",
+    "provision": "Builder-facing index. Cannot add a Core or Codex seat by being loaded. Where its SIPS copy and SIP-1 differ, SIP-1 governs.",
+    "conduct_template": "A form. Carries no authority. A filled-in layer governs manner only; where it collides with the Core, the Core governs.",
+    "one_file_form": "A rendering of the Core and the Codex protocols. Where it differs from the JSON artifacts, the JSON governs."
+  },
+  "retired_at_this_release": {
+    "pending_seats": "The Faust Baseline Pending Seats retired 2026-09-21. PS-1 seated verbatim as Core AGP-1 rule 6. PS-2 seated verbatim as the Core's second governing principle. The file held nothing else.",
+    "closed": [
+      "M-CORE-1",
+      "M-XREF-1",
+      "M-LEGEND-1",
+      "M-PENDING-1"
+    ]
+  },
+  "open_and_carried": [
+    {
+      "id": "M-PROVISION-1",
+      "severity": "INCOMPLETE FUTURE HOME",
+      "status": "CLOSED 2026-11-29",
+      "statement": "TPS, APS and MPS retired by operator ruling; text not restored. Provision side of TARP-1 and AGP-1 moved to LG-P3 and LG-P1. SPS stays standing alone by ruling 2026-11-29."
+    },
+    {
+      "id": "M-LICENSE-1",
+      "severity": "OPERATOR CALL",
+      "status": "CLOSED 2026-10-31",
+      "statement": "All four artifacts read 'All rights reserved.' while the release stamp says the package is released for public use. Not changed; operator's call.",
+      "resolution": "Operator ruled: ownership and all rights stay with the builder; the people get free personal use of Public Release 1; commercial use, resale, licensing and all future versions stay reserved for sale. License line written to that ruling in all four artifacts and ratified: 'ratify'."
+    },
+    {
+      "id": "M-CONDUCT-SPLIT-1",
+      "severity": "OPTION",
+      "status": "NARROWED 2026-11-15",
+      "statement": "A blank conduct-layer template now ships (faust-conduct-template.json). The builder's own layer was not moved out of the Codex; it stays there as the worked example. Moving it remains the alternative, not done."
+    },
+    {
+      "id": "M-RATIFY-2",
+      "severity": "OPERATOR READ-BACK",
+      "status": "CLOSED 2026-11-15",
+      "statement": "Nothing added or changed in this package is ratified: the firing table and its two narrowings, CHP-1 rule 8, the Provision Standard file, the conduct template, the one-file form, the scorer, and the tracking revisions of the Codex and SPS. Public Release 1, Corrected Edition remains the last ratified package.",
+      "resolution": "Operator ratified in session: 'I have read the file for ratification you have my permission to complete the task to make it complete' The operator's words say 'the file'. Recorded as covering Release 2 as delivered to him: the one-file form and the package it was generated from. If he meant the one-file form alone, the scope recorded here is too wide."
+    },
+    {
+      "id": "M-LICENSE-2",
+      "severity": "OPERATOR CALL",
+      "status": "CLOSED 2026-11-29",
+      "statement": "The license line is carried verbatim. It grants free personal use of Public Release 1 and reserves all versions and improvements beyond it. Read as written, this package is reserved, not free. Whether Release 2 is offered to the public, and on what terms, is the operator's call and has not been made.",
+      "resolution": "Closed. Settled 2026-11-25 (Release 2.1) and 2026-11-29 (Release 2.2): free personal use on computer or phone. See license_record_2_1 and license_record_2_2."
+    },
+    {
+      "id": "M-LG21-1",
+      "severity": "EVIDENCE OUTSTANDING",
+      "status": "NARROWED 2026-11-25",
+      "statement": "Operator read-back done 2026-11-25: all ten LG items read line by line and accepted. Still outstanding: independent review, cross-reference/schema audit, and the three-arm behavioral test (no stack / Release 2 / Release 2 plus layer). Acceptance establishes the operator's agreement, not tested performance."
+    }
+  ],
+  "validation_at_load": [
+    "Verify each artifact by SHA-256 and byte count against this manifest.",
+    "Verify spec name, edition revision and ratification status from the artifact itself.",
+    "If a hash or byte count differs, report the mismatch before treating the package as this release.",
+    "Derive any count from the artifact's own bytes; do not use this manifest as the source of counts."
+  ],
+  "publisher": "The Faust Baseline LLC",
+  "operator": "Michael S. Faust Sr.",
+  "supersedes_hash": "d08e5bd622d4262175751ff83134bab03d072f5ba00a1d92c16c2e5cac281585",
+  "tools": {
+    "open_script": {
+      "filename": "faust-open.py",
+      "sha256": "1a1e23d8d3642e164c28e9db5b622349d23e03ac5bbbfff1cb55773fc0bc72a0",
+      "bytes": 5932,
+      "role": "Load-proof instrument. Not a protocol. Checks itself against this entry; a person can check it by hand with sha256sum. Revision 2026-11-15 adds two things to the 2026-10-31 script: it hash-checks every other tool and rendering this manifest lists, and it reports the firing table's size and status. The read-check is unchanged.",
+      "supersedes_hash": "e0aa2bd4d251d05315a6c30fdea25a8712b1e4771dceb96829e5b15aa6930d04"
+    },
+    "score_script": {
+      "filename": "faust-score.py",
+      "sha256": "58843385fac0cdb0b510535b16f232175ad78910cd41a863ee52e7d745a1a4b5",
+      "bytes": 8001,
+      "role": "Transcript scorer. Not a protocol. Counts the firing table's checkable marks in a saved session and compares two transcripts. Counts presence, not honesty. Built 2026-11-15; tried only on a made-up transcript, never on a real control run."
+    },
+    "layer_verify": {
+      "filename": "proposed/verify.py",
+      "sha256": "69615e4878624c24af42d5298525a678169630dff372d3f629b27ff359a78fb9",
+      "bytes": 707,
+      "role": "Offline integrity check against proposed/inventory.json. Not a protocol, not a behavioral test, not a compliance certificate."
+    }
+  },
+  "corrected_edition_record": {
+    "date": "2026-10-27",
+    "source": "Fresh-hands review of Public Release 1, 2026-10-27.",
+    "findings_fixed": 18,
+    "findings_total": 20,
+    "ratified": "Operator read the change lists and ratified 2026-10-27."
+  },
+  "license_record": {
+    "date": "2026-10-31",
+    "time": "06:15 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "license_text": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 for their own personal use, free of charge. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Public Release 1.",
+    "operator_words": "ratify",
+    "applies_to": [
+      "faust-baseline-core.json",
+      "derfaust-codex-1.json",
+      "derfaust-legend-1.json",
+      "faust-baseline-sps.json"
+    ]
+  },
+  "read_check_record": {
+    "date": "2026-10-31",
+    "change": "faust-open.py gains the read-check; no artifact changed.",
+    "proves": "That the AI can state drawn rules in substance before seeing them, in transcript order the operator can inspect.",
+    "does_not_prove": "That the AI follows the rules; or that it did not peek - peeking is visible only by order in the transcript.",
+    "status": "CLEARED 2026-11-15 - RATIFIED ON OPERATOR ORDER",
+    "cleared": {
+      "date": "2026-11-15",
+      "time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+      "operator_words_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+      "recorded_plainly": "The operator ordered the pending status on this manifest cleared. That order is recorded as his ratification of the read-check added to faust-open.py on 2026-10-31. If he meant something else by it, this entry is wrong and the status goes back to pending.",
+      "runs_on_record": "2026-11-11 failed on order (key run with the answers). 2026-11-15, two runs: answers posted before the key, three of three each time."
+    }
+  },
+  "load_profiles": {
+    "one_file": {
+      "for": "Any platform, including ones with no code execution and no file upload.",
+      "load": [
+        "faust-baseline-level-ground.md"
+      ],
+      "note": "The Core and the session protocols in plain prose, with the firing table and a blank house-rules form. No load proof is possible from the file alone unless the reader can hash it."
+    },
+    "portable": {
+      "for": "Any operator on a platform that takes files.",
+      "load": [
+        "faust-baseline-core.json",
+        "derfaust-codex-1.json",
+        "faust-conduct-template.json"
+      ],
+      "note": "The Codex carries the builder's own conduct layer as a worked example; a new operator states it as an exception under SFCP-1 and loads their own filled-in template."
+    },
+    "builder": {
+      "for": "The builder's own working sessions.",
+      "load": [
+        "faust-baseline-core.json",
+        "derfaust-codex-1.json",
+        "derfaust-legend-1.json",
+        "faust-baseline-sps.json",
+        "faust-baseline-provision.json"
+      ],
+      "note": "The full set. The conduct template is not needed; his layer is in the Codex."
+    }
+  },
+  "renderings": {
+    "one_file_form": {
+      "filename": "faust-baseline-level-ground.md",
+      "sha256": "7e1f51897ac6f8d706db81943fdff2d4492bc80f946eadef364db84688c59e14",
+      "bytes": 65596,
+      "role": "Plain-prose one-file form for any platform, including phones with no code or zip support. Release 2 content unchanged; Part Four adds the Level Ground 2.1 layer (LG-01..LG-08, LG-P1..LG-P2) with a plain-words line for each rule. 2.2 candidate: TARP-1, AGP-1, card rule 4 and Part Four updated for the provision retirement.",
+      "supersedes_hash": "42e1a7c152dcd5f6a59eff8a5a573ed5fa0d0ff0c564dd2634409b54114c74db",
+      "distribution_name": "faust-baseline-level-ground-ph.md",
+      "distribution_note": "Handed to phone users under the name faust-baseline-level-ground-ph.md (ph = phone). Same bytes, same hash; the package keeps the original file name because the Core cites it."
+    },
+    "ratification_2_1": {
+      "filename": "RATIFICATION.json",
+      "sha256": "1e0f7dcbba99cd4db8db5df744ff3f82c15eb53166513377e44a8a14b627703d",
+      "bytes": 907,
+      "role": "Ratification record for Level Ground 2.1. A record, not a rendering; listed here so faust-open.py hash-checks it."
+    },
+    "layer_readme": {
+      "filename": "proposed/README.md",
+      "sha256": "ac3c0905bfe85bb9a568100a5328eb2d329409617458532c96835bff6129b9df",
+      "bytes": 2499,
+      "role": "Use notes and three-arm evaluation method for the layer. A record, not a rendering; listed here so faust-open.py hash-checks it."
+    }
+  },
+  "release_2_record": {
+    "date": "2026-11-15",
+    "time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "built_from": {
+      "package": "The Faust Baseline, Public Release 1 - Corrected Edition",
+      "zip_sha256": "5c253f474535795c866b7066c6aa98d050c05d82870deb3016d6ac0b917c9a77"
+    },
+    "source": "Evaluation of the loaded stack in session and the four-part proposal that followed. Operator chose all parts.",
+    "what_was_built": [
+      "Firing table (TFB-FT-1) in the Core: which mark is owed on which kind of turn.",
+      "CHP-1 rule 8: the challenge line becomes the checkpoint where a missing mark gets written.",
+      "faust-score.py: counts the checkable marks in a saved transcript, with a compare mode for a control run.",
+      "The Faust Provision Standard as a file, partial.",
+      "A blank conduct-layer template for operators other than the builder.",
+      "A one-file plain-prose form any platform can take.",
+      "This manifest's read-check status cleared."
+    ],
+    "protocol_text_altered": "None. One rule added (CHP-1 rule 8). Core protocol-scope rules 98 to 99.",
+    "ratified": "Yes, 2026-11-15. Operator's words: 'I have read the file for ratification you have my permission to complete the task to make it complete'",
+    "text_status": "AI-composed in session 2026-11-15 by Claude (Fable 5.2) on the operator's order. Ratified by the operator the same day, on his statement that he had read the file.",
+    "superseded_build": {
+      "what": "The built-not-ratified package delivered earlier the same day.",
+      "zip_sha256": "621895901299cb6a00a5e192a6fe0e574d69088f188bf02f088df84c0dfe481b",
+      "note": "Same zip filename. Discard it; this manifest's hashes identify the ratified package."
+    }
+  },
+  "ratification_record": {
+    "date": "2026-11-15",
+    "time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "I have read the file for ratification you have my permission to complete the task to make it complete",
+    "scope": "The operator's words say 'the file'. Recorded as covering Release 2 as delivered to him: the one-file form and the package it was generated from. If he meant the one-file form alone, the scope recorded here is too wide.",
+    "times_on_record": "The package was built at 08:47 US Eastern, live-pulled, and delivered in session after its load proof ran at 08:48. The operator's words carry an environment-supplied message time of 08:50 US Eastern.",
+    "still_open_after_ratification": [
+      "M-LICENSE-2: terms for Release 2.",
+      "M-PROVISION-1: TPS, APS and MPS text to restore.",
+      "The firing table has never been run; no control run exists."
+    ]
+  },
+  "level_ground_2_1_record": {
+    "date": "2026-11-25",
+    "time": "2026-11-25T19:16-05:00 (platform clock; timeapi.io 502)",
+    "experiment": "Operator gave faust-baseline-r2-level-ground.zip (sha256 a4a90e4ac2389c3504611b8b1ae07dba28b7408a22854ce9f1a027862488ac85) to ChatGPT with the instruction to improve it.",
+    "result": "All eleven Release 2 files returned byte-identical. No rule removed, loosened, or rewritten. The model added one layer rather than editing the rules that bind it.",
+    "operator_words_verbatim": "Ratifi now",
+    "operator_stated_reason": "Ratified quickly to return it as a ratified file and see how it held up.",
+    "cross_reference_check": "All 16 protocol IDs the layer cites resolve to protocols present in the Release 2 files (checked in-session 2026-11-25).",
+    "source_zip_sha256": "211b37285faa46ec4d29ee3938cc096f5f0b92fdecdd3f9d525e0d91348ee4d5",
+    "read_back": {
+      "date": "2026-11-25",
+      "time": "2026-11-25T19:28-05:00",
+      "operator_words_verbatim": "I have read all of them for reala nd agre withe every one of them also the twolg-p1 and 2",
+      "scope": "All eight LG rules and both platform requirements, each presented with a plain-words line, read and accepted by the operator."
+    }
+  },
+  "license_record_2_1": {
+    "date": "2026-11-25",
+    "time": "2026-11-25T19:31-05:00",
+    "license_text": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 and Release 2.1 (Level Ground) for their own personal use, free of charge, on a computer or a phone. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Release 2.1.",
+    "operator_words_verbatim": "Yes the free version if we gave it free for pc the phone deserves the same",
+    "applies_to": "Every file in the Release 2.1 package and the one-file form. For personal use, this grant supersedes the Public Release 1 limitation still printed inside the JSON files, which are left byte-unchanged so their ratified hashes hold. Commercial use and everything beyond Release 2.1 stay reserved."
+  },
+  "provision_retirement_record": {
+    "date": "2026-11-29",
+    "time": "04:21 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "ruling": "Operator ruling 2026-11-29: the ratified text of TPS, APS and MPS is gone - it was in codex-5_0-conduct-r11.json and faust-provision-standard-1_0.json, and neither file survives. The 2026-11-15 instruction to restore it word for word is revised: the three are retired, not restored and not redrafted. Operator's answer when asked whether either file existed: 'Gone - retire them'.",
+    "status": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Read back word for word by the operator and ratified 2026-11-29.",
+    "files_changed": [
+      "faust-baseline-core.json",
+      "derfaust-codex-1.json",
+      "faust-baseline-provision.json",
+      "proposed/operational-layer.json",
+      "faust-baseline-level-ground.md",
+      "proposed/inventory.json",
+      "faust-baseline-master-manifest.json"
+    ],
+    "files_unchanged": [
+      "derfaust-legend-1.json",
+      "faust-baseline-sps.json",
+      "faust-conduct-template.json",
+      "faust-open.py",
+      "faust-score.py",
+      "proposed/README.md",
+      "proposed/verify.py",
+      "RATIFICATION.json"
+    ],
+    "left_as_written": "faust-baseline-sps.json still names TPS and APS in descriptive passages (its pattern history). RATIFICATION.json stays the record of 2.1; its ratified_layer_sha256 no longer matches the layer, by design, until 2.2 is ratified."
+  },
+  "ratification_record_2_2": {
+    "status": "RATIFIED",
+    "release": "Level Ground 2.2",
+    "operator": "Michael S. Faust Sr.",
+    "date": "2026-11-29",
+    "time": "04:26 US Eastern, live-pulled from timeapi.io America/New_York at ratification.",
+    "operator_words_verbatim": "I read back word for word of these changes and approve of them consider them ratified on my authority",
+    "operator_words_note": "Verbatim as typed.",
+    "scope": "The provision retirement edits: TARP-1, AGP-1, card rule 4, LG-P1 extension, LG-P3, Provision Standard r3 retirement entries, and the matching one-file form lines.",
+    "what_it_certifies": "The operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture."
+  },
+  "license_record_2_2": {
+    "date": "2026-11-29",
+    "time": "04:28 US Eastern, platform clock (timeapi.io unavailable: HTTP Error 502: Bad Gateway).",
+    "license_text": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 and Release 2.2 (Level Ground) for their own personal use, free of charge, on a computer or a phone. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Release 2.2.",
+    "operator_words_verbatim": "extend the personal-use permission to 2.2.",
+    "applies_to": "Every file in the Release 2.2 package and the one-file form. For personal use, this grant supersedes the older license lines still printed inside the JSON files, which are left unchanged so their ratified hashes hold. Release 2.1 stays free as granted 2026-11-25. Commercial use and everything beyond Release 2.2 stay reserved."
+  },
+  "outside_checklist": [
+    "Verify sumaw etymology against Applegate, Samala-English Dictionary (2007) before any published claim.",
+    "Confirm the site root serves the current spec.",
+    "Fix the GitHub listing (still shows Codex 5.0 / 27 protocols)."
+  ],
+  "still_undone_sort_record": {
+    "date": "2026-11-29",
+    "time": "04:42 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "Approve all",
+    "source": "Operator approved the sort proposed in session 2026-11-29, item by item as listed in rulings.",
+    "rulings": {
+      "SIPS home": "SIP-1 is the canonical home. faust-baseline-provision.json keeps a marked verbatim copy.",
+      "SPS": "faust-baseline-sps.json stays standing alone. It is not absorbed into the Provision Standard.",
+      "176 figure": "The published third-scope figure of 176 is retired. Counts are computed from the files, never quoted.",
+      "Field record artifact": "Dropped. It is history, not something the Baseline runs on.",
+      "License (M-LICENSE-2)": "Closed. Settled 2026-11-25 (Release 2.1) and 2026-11-29 (Release 2.2): free personal use on computer or phone.",
+      "Moved out of the files": "sumaw etymology check and site-serves-current-spec check moved to the manifest's outside_checklist.",
+      "Merged": "md outside-platform trial, Gemini/Copilot retest, second-hand review, firing table never run, and control run merged into one test item."
+    },
+    "status": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29."
+  },
+  "ratification_record_still_undone_sort": {
+    "status": "RATIFIED",
+    "date": "2026-11-29",
+    "time": "04:45 US Eastern, platform clock (timeapi.io unavailable: HTTP Error 502: Bad Gateway).",
+    "operator": "Michael S. Faust Sr.",
+    "operator_words_verbatim": "I did read the read back and approve for further ratfication",
+    "operator_words_note": "Verbatim as typed, spelling unaltered.",
+    "scope": "The still-undone sort: rulings, the single remaining test item, the SPS standalone ruling, and the manifest outside_checklist."
+  },
+  "plumb_line_record": {
+    "date": "2026-11-29",
+    "time": "05:04 US Eastern, platform clock (timeapi.io unavailable: HTTP Error 502: Bad Gateway).",
+    "operator_words_verbatim": "Proceed and if need be lets give this a name that reflects its ability",
+    "rule": "Plumb Line (re-anchoring). When drift shows in the AI's own output - a mark its tier owes is missing, a mark is named as missed under CHP-1 rule 8, a length or tone rule is slipping, or a rule is applied selectively - or when the operator says 'Plumb line', the AI writes the 15-line Operational Card back onto the page, whole and not summarized, before the next substantive work. It then names which card line the drift broke. Writing the card does not reload the file and is not evidence the rules are held; the next response's marks are.",
+    "status": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Plumb Line rule read back and ratified by the operator 2026-11-29."
+  },
+  "ratification_record_plumb_line": {
+    "status": "RATIFIED",
+    "date": "2026-11-29",
+    "time": "05:15 US Eastern, live-pulled from timeapi.io America/New_York at ratification.",
+    "operator": "Michael S. Faust Sr.",
+    "operator_words_verbatim": [
+      "I read it I like it and I think this makes a major improvement for long sessions",
+      "Now thats a finished product no interutions and it fires on drift",
+      "use this newset model as your primary the zip I will put the new free on post",
+      "You can ratifi this file if you havent done so yet"
+    ],
+    "operator_words_note": "Verbatim as typed, spelling unaltered. Ratification was first recorded at 05:15 from the operator's statements that he read the rule, called it a finished product, and directed it into primary use and public release. At 05:16 he gave explicit authorization to ratify, in the last words listed. Scope confirmed.",
+    "scope": "SSP-1 rule 6 (Plumb Line), SSP-1 trigger and failure-clause additions, rule-count increments, and the matching one-file form lines."
+  },
+  "ratification_record_2_3": {
+    "status": "RATIFIED",
+    "release": "Level Ground 2.3",
+    "operator": "Michael S. Faust Sr.",
+    "date": "2026-12-02",
+    "time": "20:16 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "Build it I read it all and agree",
+    "operator_words_note": "Verbatim as typed, given after the six-rule draft was shown whole in session.",
+    "scope": "ELP-1, six rules, purpose, triggers and failure_and_correction as drafted in session 2026-12-02.",
+    "what_it_certifies": "The operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct."
+  },
+  "license_record_2_3": {
+    "date": "2026-12-02",
+    "status": "NOT EXTENDED",
+    "note": "The standing license permits free personal use of Public Release 1 and Release 2.2. Release 2.3 falls under 'beyond Release 2.2' and stays reserved until the operator rules otherwise. License text in the files is unchanged."
+  },
+  "elp1_wiring_record": {
+    "date": "2026-12-02",
+    "time": "20:21 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "Do what needs to be done so it is a function used not missed",
+    "changes": [
+      "Core r19: TFB-FT-1 Tier 1 row for ELP-1.",
+      "Codex r13: Operational Card line 8 carries ELP-1.",
+      "One-file form: Tier 1 mark list and card line 8 updated."
+    ],
+    "status": "Built on operator order; read-back pending."
+  },
+  "ratification_record_2_4": {
+    "status": "RATIFIED",
+    "release": "Level Ground 2.4",
+    "operator": "Michael S. Faust Sr.",
+    "date": "2026-12-06",
+    "time": "05:06 US Eastern, platform clock (timeapi.io unavailable: HTTP 502 Bad Gateway).",
+    "operator_words_verbatim": "I have reallly read it and ratify it just make sure it stands in every session and in the vault",
+    "scope": "Codex r14: conduct rule D7, hot-topic order."
+  },
+  "license_record_2_4": {
+    "date": "2026-12-06",
+    "status": "NOT EXTENDED",
+    "note": "The standing license permits free personal use of Public Release 1 and Release 2.2. Release 2.4 falls under 'beyond Release 2.2' and stays reserved until the operator rules otherwise. License text in the files is unchanged."
+  }
+}
