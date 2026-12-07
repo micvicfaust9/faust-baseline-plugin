@@ -1,0 +1,15 @@
+{
+  "name": "faust-baseline",
+  "description": "The Faust Baseline - session governance for one person and one AI in one session. Publisher: The Faust Baseline LLC.",
+  "owner": {
+    "name": "The Faust Baseline LLC - Michael S Faust Sr.",
+    "url": "https://www.intelligent-people.org/"
+  },
+  "plugins": [
+    {
+      "name": "faust-baseline",
+      "source": "./fb-upload/faust-baseline",
+      "description": "The Faust Baseline, Release 2.4 - Level Ground Edition. Session governance: a written conduct standard for one person and one AI in one session, opened with a load proof computed from the files."
+    }
+  ]
+}
