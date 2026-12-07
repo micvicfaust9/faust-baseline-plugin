@@ -1,0 +1,19 @@
+{
+  "name": "faust-baseline",
+  "version": "2.4.4",
+  "description": "The Faust Baseline, Release 2.4 - Level Ground Edition. A written conduct standard for one person and one AI in one session. Run the open to load the ratified stack, prove the load from the files, and hold it as the working default for the session. Directory edition: the load-proof check is carried as text.",
+  "author": {
+    "name": "Michael S Faust Sr.",
+    "url": "https://www.intelligent-people.org/"
+  },
+  "homepage": "https://www.intelligent-people.org/",
+  "license": "SEE LICENSE IN README.md",
+  "keywords": [
+    "session governance",
+    "ai conduct",
+    "faust baseline",
+    "drift",
+    "verification"
+  ],
+  "icon": "icon.png"
+}
