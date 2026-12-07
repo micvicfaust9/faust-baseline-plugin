@@ -1,0 +1,18 @@
+{
+  "status": "RATIFIED",
+  "release": "Level Ground 2.1",
+  "operator": "Michael S. Faust Sr.",
+  "date": "2026-11-25",
+  "authorization": "Ratifi now",
+  "scope": "Eight operational rules LG-01 through LG-08 and supporting requirements LG-P1 and LG-P2; accompanying verification and evaluation procedure.",
+  "source_candidate_sha256": "6156aefef63730149c17b3e9a10baf0ca44997c19da38ccb88e5b1b0ba64450e",
+  "source_candidate_layer_sha256": "c51648a70cfaaf3e5761fb5edf24b7de7e378824a1ba2f2a3b89050202ecee21",
+  "limitations": [
+    "Independent review and behavioral tests outstanding",
+    "Complete cross-reference and schema audit outstanding",
+    "TPS, APS and MPS historical text missing",
+    "Provision Standard historical ratification scope unresolved"
+  ],
+  "original_release_files_unchanged": true,
+  "ratified_layer_sha256": "fb8f505597992ba60c8307ea7c62e03337930ec54d18cc9d01a43583322e524a"
+}

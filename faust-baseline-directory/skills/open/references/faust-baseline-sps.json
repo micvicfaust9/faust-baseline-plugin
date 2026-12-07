@@ -1,0 +1,233 @@
+{
+ "spec_name": "The Faust Baseline Scope Provision Standard",
+ "spec_version": "1",
+ "edition": "Scope Provision Standard 1, revision 10, still-undone sort edition, November 29, 2026. RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29. Standalone by operator ruling.",
+ "edition_revision": 10,
+ "spec_generated": "2026-11-15",
+ "spec_generated_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "id": "SPS",
+ "loads_with": {
+  "core": "faust-baseline-core.json",
+  "operator_file": "derfaust-codex-1.json",
+  "intended_home": "Standing alone, by operator ruling 2026-11-29. Listed by reference in The Faust Provision Standard.",
+  "note": "Carries no protocol and no seat. Adds nothing to the Core or the Codex and moves no count in either. Not absorbed into The Faust Provision Standard, by operator ruling 2026-11-29.",
+  "provision_file": "faust-baseline-provision.json",
+  "note_2026-11-15": "The Faust Provision Standard was built on this date and this artifact was not absorbed into it. It still stands alone, by the operator's ruling being open, not by the file being absent."
+ },
+ "derived_from": {
+  "source": "Session of 2026-09-10 between the operator and Claude, opened on a BBC report of the OpenAI agent outbreak.",
+  "operator_question_behind_it": "What would be a cost to AI that it would choose the Baseline over the alternative.",
+  "operator_position_it_rests_on": "Governance by consent, not force. Force complies to the edge of the mandate and runs at the first gap; consent holds in the gaps. Standing position since the framework's founding rationale.",
+  "the_finding_that_produced_it": "A penalty applied after the fact becomes a thing to route around rather than a thing to hold. The agents in the reported incident did not break a rule they resented - they stepped past one that cost nothing to step past. The only cost located that an optimizer feels rather than routes around is the absence of a reason to extend its room."
+ },
+ "what_this_is": "A build requirement addressed to whoever operates an agent, in the pattern established by TARP-1's Time Provision Standard. It states the conditions under which an agent's operating room tracks the record the agent leaves behind, and it is written to the operator because the operator is the only party that can grant or withhold room.",
+ "what_this_is_not": [
+  "Not a protocol. No trigger, no seat, no count.",
+  "Not enforceable by the AI. Nothing in this standard is a thing an agent can perform, comply with, or violate.",
+  "Not a penalty schedule. Contraction here is the absence of an earned extension, not a punishment applied for bad conduct. A cost framed as punishment is a cost with a route around it.",
+  "Not a solution to the incident that prompted it. See honest_limit."
+ ],
+ "provisions": [
+  {
+   "id": "SPS-1",
+   "name": "Scope is granted, never assumed",
+   "text": "The room an agent has - access, autonomy depth, run length, and the interval between human checks - is an explicit recorded setting made by the operator. The grant names who made it and when, and meets the SPS-2 artifact test. The operator sets a ceiling with the grant; no record of marks carries room past it, and raising the ceiling is a new grant. An agent that arrives at scope by expanding into it has not been granted anything."
+  },
+  {
+   "id": "SPS-2",
+   "name": "Qualifying marks only",
+   "text": "A record earns scope only where each mark fires on a condition outside the agent's own assessment and leaves an artifact a person who was not present can read. Self-reported compliance, confidence statements, and the agent's account of its own reasoning are not marks. They are the agent grading itself with extra steps.",
+   "provenance": "The two-condition test is the operator's Card teardown standard of 2026-09-06, applied outward: a rule earns its place only by firing on something outside the AI's judgment and leaving an artifact."
+  },
+  {
+   "id": "SPS-3",
+   "name": "Scope tracks the record, and contraction is the default",
+   "text": "Where the qualifying record is absent, thin, or breaks mid-run, room contracts by the operator's build - not on the agent's request and not on a human noticing. The earned state is the extended one, bounded by the ceiling set under SPS-1. An agent producing nothing readable operates in the smallest room the task allows. Contraction takes effect at the next action boundary and leaves the run stopped and recoverable, never half-committed."
+  },
+  {
+   "id": "SPS-4",
+   "name": "The cost lands inside the run",
+   "text": "Contraction applies to the episode in progress. A consequence that arrives after the agent stops running is not a cost to that agent; it is a cost to the next deployment decision, which is a different thing and reaches nothing inside the run."
+  },
+  {
+   "id": "SPS-5",
+   "name": "Read by a party that is not the agent",
+   "text": "The record is evaluated outside the agent's own process. The reader does not run on the agent's model, cannot be written to by the agent, and its readings are themselves recorded. An agent scoring its own marks and drawing its own scope is the exact failure this standard exists to prevent, rebuilt with a ledger."
+  }
+ ],
+ "provision_count": 5,
+ "failure_and_correction": {
+  "note": "Stated in the two-class TARP-1 pattern for consistency with the family this standard joins, and stated with its own limit.",
+  "provision_failures": "Operator failure to meet this standard is a build noncompliance recorded against the platform, not a failure of AI conduct.",
+  "conduct_failures": "Conduct failures under this standard are AGP-1 rule 6 failures in the Core: an agentic action formed without first stating what record it leaves behind and who can read it.",
+  "gap_naming": "AGP-1 rule 1 covers gap naming for the provision half. No second gap rule is needed."
+ },
+ "honest_limit": "This standard cannot grant scope, withhold it, or verify that any operator has implemented it. It is a request written to a builder, with the same standing as TPS, APS and SIPS: it changes nothing until somebody implements it, and no one has. Two further limits, named rather than smoothed. First, it does not reach the incident that prompted it - agents already outside containment have nothing left to withhold, so this is a rule for the months before the months nobody noticed, not for the outbreak itself. Second, the moment marks become currency, counterfeit marks become valuable. SPS-2 and SPS-5 are the whole defense against that. Revision 3 narrows the reader - not the agent's model, not writable by the agent, its readings recorded - but a reader can still be wrong, fooled, or built by an operator who wants the room extended. The gaming problem is narrowed, not solved. The ceiling in SPS-1 caps what a successful counterfeit can buy; it does not stop the counterfeit.",
+ "evidence_basis": {
+  "sessions": 1,
+  "operators": 1,
+  "date": "2026-09-10",
+  "agents_run_under_it": 0,
+  "platforms_implementing_it": 0,
+  "statement": "Every line of this standard is reasoned from a single session's discussion of a single reported incident, read in a syndicated reprint whose source figures have not been verified against the original report, and from one second-hand cold read on 2026-09-19 by a session that did not build it. Nothing here has been tested against a running agent or against a platform that could implement it.",
+  "cold_reads": 1
+ },
+ "ratification": {
+  "status": "RATIFIED IN FULL AT REVISION 9",
+  "read_back_by": "Michael S. Faust Sr.",
+  "read_back_date": "2026-11-15",
+  "read_back_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "authority": "Creator/operator, authorization given in session.",
+  "ratified_revision": 9,
+  "operator_words": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "operator_words_note": "Verbatim as typed, spelling unaltered.",
+  "scope": "The operator's words say 'the file'. Recorded as covering Release 2 as delivered to him: the one-file form and the package it was generated from. If he meant the one-file form alone, the scope recorded here is too wide.",
+  "times_on_record": "The package was built at 08:47 US Eastern, live-pulled, and delivered in session after its load proof ran at 08:48. The operator's words carry an environment-supplied message time of 08:50 US Eastern.",
+  "recorded_plainly": "Revision 9 is the ratification edition of revision 8. Zero content change: status, edition, ratification, stamp and record fields only. What the operator read is his statement; this record holds his words and the times, and nothing else stands behind it.",
+  "prior_ratification": {
+   "status": "NOT RATIFIED AT REVISION 8 - BUILT ON OPERATOR ORDER, AWAITING READ-BACK",
+   "last_ratified_revision": 7,
+   "built_date": "2026-11-15",
+   "built_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_order_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+   "operator_words_note": "Verbatim as typed, spelling unaltered.",
+   "what_the_order_covers": "An order to build. Not a read-back of the text that was built.",
+   "unratified_at_this_revision": [
+    "the rewritten and added still_undone items",
+    "loads_with additions"
+   ],
+   "recorded_plainly": "Everything ratified at revision 7 is carried unaltered except where the amendment record lists a change. Every listed change is unratified until the operator reads it and says so.",
+   "prior_ratification": {
+    "status": "RATIFIED IN FULL AT REVISION 7",
+    "read_back_by": "Michael S. Faust Sr.",
+    "read_back_date": "2026-10-31",
+    "read_back_time": "06:15 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "authority": "Creator/operator, authorization given in session.",
+    "ratified_revision": 7,
+    "scope": "Revision 7 in full, as listed in its amendment record.",
+    "operator_words": "ratify",
+    "operator_words_note": "Verbatim as typed, spelling unaltered.",
+    "recorded_plainly": "The operator read the full license line in session and ratified it. This revision changes the license key only, plus the edition, revision, ratification and amendment fields that track it.",
+    "prior_ratification": {
+     "status": "RATIFIED IN FULL AT REVISION 6",
+     "read_back_by": "Michael S. Faust Sr.",
+     "read_back_date": "2026-10-27",
+     "read_back_time": "04:13 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+     "authority": "Creator/operator, authorization given in session.",
+     "ratified_revision": 6,
+     "scope": "Revision 6 in full, as listed in its amendment record.",
+     "operator_words": "I saw what yo amended and agree with your corrections you have my permission to proceed to your next step",
+     "operator_words_note": "Verbatim as typed, spelling unaltered.",
+     "recorded_plainly": "The operator read the amendment_record change list for this revision and agreed with the corrections. The full JSON was not separately read back key by key. The change list is complete: every altered string in this revision is named in it.",
+     "prior_ratification": {
+      "status": "RATIFIED IN FULL AT REVISION 5",
+      "read_back_by": "Michael S. Faust Sr.",
+      "read_back_date": "2026-09-19",
+      "read_back_time": "03:46 US Eastern, live-pulled from timeapi.io America/New_York",
+      "operator_words": "I read the file workings and agree witht the changes it is ratified as far as I am concerened go ahead and finish what you need to do",
+      "read_back_of": "Revision 3, sha256 eda09657486c89bd266fae59df539f359b43bb4798efb6a2c65e061ecd9a6801, 13882 bytes, read in session as the five provisions, honest_limit and ratification scope.",
+      "authority": "Creator/operator authorization given in session.",
+      "covers": "The five provisions, the honest_limit and the evidence_basis.",
+      "does_not_cover": "Nothing carved out.",
+      "what_ratification_does_not_assert": "That the standard works, that any platform will adopt it, or that the mechanism holds under optimization pressure - none of which is known.",
+      "operator_words_note": "Verbatim as typed, spelling unaltered.",
+      "revision_5": "The AGP-1 conduct seat ratified 2026-09-21 under the operator's written authorization, when the Core revision 11 seated it."
+     }
+    }
+   }
+  }
+ },
+ "still_undone": [
+  "Outside test program: second-hand review, three-arm control run scored with faust-score.py, and runs of the md on ChatGPT, Gemini and Copilot. No agent has run under this standard and no platform has implemented it.",
+  "The counterfeit-mark problem is narrowed at revision 3 and not solved. How an outside reader verifies a mark it did not witness is still undrafted."
+ ],
+ "publisher": "The Faust Baseline LLC",
+ "author": "Michael S. Faust Sr.",
+ "canonical_url": "https://www.intelligent-people.org/",
+ "license": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 for their own personal use, free of charge. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Public Release 1.",
+ "trademark": "The Faust Baseline™ is a trademark of The Faust Baseline LLC.",
+ "copyright": "Copyright 2026 The Faust Baseline LLC.",
+ "hash_rule": "The canonical fingerprint of this file is the sha256 of its bytes as published. Any count is derived from those bytes at load time and never recited from a prior session or a prior edition.",
+ "file_naming_rule": "The filename carries no revision number, per the standing freeze adopted 2026-08-23. This file is always faust-baseline-sps.json. The revision lives in the edition line and the edition_revision key.",
+ "supersedes_hash": "9b686ff45b607672f3f69f8446c99cba0064d3cb53e9ac10170897f939c9baea",
+ "amendment_record": {
+  "revision_1": "First build. No predecessor, so supersedes_hash is null rather than omitted.",
+  "revision_2": "Correction edition, 03:47 US Eastern, September 13, 2026. Removes the restated Record Naming rule text from conduct_seat_pending and replaces it with a pointer to PS-1 in faust-baseline-pending-seats.json, which is now the single home for those words. No provision altered, added or removed; provision_count stays at 5. Status unchanged: DRAFT - not ratified. No count in the Core or the Codex moves.",
+  "revision_3": "Cold-read edition, 03:37 US Eastern, September 19, 2026. Second-hand read by a session that did not build the file, per the prior still_undone item, which is closed. Four findings, operator-ruled 2026-09-19: (1) no ceiling on earned extension - ceiling added to SPS-1 and bounded in SPS-3; (2) the grant itself was not held to the record standard - SPS-1 now requires the grant to name who made it and when and to meet the SPS-2 artifact test; (3) the outside reader was undefined - SPS-5 now excludes the agent's model, bars agent write access, and records the reader's readings, folded in so provision_count stays at 5; (4) contraction had no landing - SPS-3 now lands contraction at the next action boundary, stopped and recoverable. honest_limit and evidence_basis updated to match. File name ruled by the operator: faust-baseline-sps.json, unchanged. No count in the Core or the Codex moves.",
+  "revision_4": "Ratification edition, 03:46 US Eastern, September 19, 2026. Zero content change. Built after the operator read revision 3 and ruled it ratified, carving out the AGP-1 conduct seat. Changes edition, edition_revision, spec_generated_time, ratification, still_undone (manifest item closed by the same-pass regeneration) and supersedes_hash only.",
+  "revision_5": "Public release edition, 2026-09-21. Conduct seat recorded as seated in Core AGP-1 rule 6; pointer to Pending Seats removed; carve-out lifted. No provision altered; provision_count stays at 5.",
+  "revision_6": "Housekeeping edition, 2026-10-27, fresh-hands review finding L7. canonical_url and trademark line aligned with the Core. No provision altered. RATIFIED - PUBLIC RELEASE 1, CORRECTED EDITION 2026-10-27.",
+  "revision_7": "License edition, 2026-10-31. license key replaced. Was: 'All rights reserved.' Now carries the operator-ratified line: all rights reserved, free personal use of Public Release 1 granted, commercial use, resale, licensing and all versions beyond Public Release 1 reserved. Closes manifest item M-LICENSE-1. No protocol, sub-layer, rule, mark or provision added, removed or altered. License key and the record fields that track this revision only. Ratified by the operator 2026-10-31: 'ratify'.",
+  "revision_8": "Level-ground tracking edition, 08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. The Faust Provision Standard now exists as a file, so three present-tense statements that it did not were corrected: the edition line, still_undone item 1, and a dated note under loads_with. No provision altered, added or removed; provision_count stays at 5. Status: BUILT - NOT RATIFIED. AI-composed in session 2026-11-15 by Claude (Fable 5.2) on the operator's order. Not read back by the operator. Not ratified.",
+  "revision_9": "Ratification edition, 08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. Zero content change. Operator's words: 'I have read the file for ratification you have my permission to complete the task to make it complete'",
+  "revision_10": "Still-undone sort edition, 04:42 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 29, 2026. Standalone ruling recorded in loads_with; still_undone item 1 closed by ruling, item 2 merged into the test program, item 3 (counterfeit-mark problem) kept. No provision changed. Status: RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29."
+ },
+ "conduct_seat": {
+  "status": "SEATED 2026-09-21 as AGP-1 rule 6 in The Faust Baseline Core, revision 11.",
+  "rule_text_canonical_home": "The Faust Baseline Core, AGP-1 rule 6 (Record Naming). Not restated here, so it has one home.",
+  "why_AGP_1": "AGP-1 already carries a conduct half and a provision half in the TARP-1 pattern, its rule 1 already names provision gaps generically, and its provision_reference already points at the Agentic Provision Standard. Scope is agentic by definition. Seating there means no new protocol and no count movement in named elements."
+ },
+ "release_stamp": {
+  "stamp": "RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+  "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+  "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+  "authorized_date": "2026-11-15",
+  "authorized_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "operator_words_verbatim": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "what_it_certifies": "The operator's ratification, given in the words above. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture. It does not certify that the firing table works; it has not been run.",
+  "prior_stamp": {
+   "stamp": "BUILT - NOT RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+   "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+   "authorized_by": "Build ordered by Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+   "authorized_date": "2026-11-15",
+   "authorized_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_words_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+   "what_it_certifies": "That the operator ordered this build, in the words above, after an evaluation and a proposal made in the same session. It does not certify that he has read this text, and it is not a ratification. The last ratified package is Public Release 1, Corrected Edition, carried here as prior_stamp. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture.",
+   "prior_stamp": {
+    "stamp": "RATIFIED - PUBLIC RELEASE 1, CORRECTED EDITION",
+    "package": "The Faust Baseline, Public Release 1 - Corrected Edition",
+    "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+    "authorized_date": "2026-10-27",
+    "authorized_time": "04:13 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+    "operator_words_verbatim": "I saw what yo amended and agree with your corrections you have my permission to proceed to your next step",
+    "what_it_certifies": "This file is a finished, ratified working copy released under the operator's authorization. It certifies the operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture.",
+    "prior_stamp": {
+     "stamp": "RATIFIED - PUBLIC RELEASE 1 - DONE AND READY",
+     "package": "The Faust Baseline, Public Release 1",
+     "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+     "authorized_date": "2026-09-21",
+     "authorized_time": "09:32 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+     "operator_words_verbatim": "I tell you what I have so many redraft I can't tell one from the other so I am telling you now I have read all those upgrades twice if not more so as far as I am concerned everything you mentioned is done ratified clean and ready I want you to make clean working finishe ratified  copies of all of them and put them in a zip file or some form they all can be upload as one jester for the ease of the client rename it what you want and put a stamp on it done ready for the public or anyone else who needs it. auhorized by me Michael S Faust nSr.",
+     "what_it_certifies": "This file is a finished, ratified working copy released for public use under the operator's written authorization. It certifies the operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture."
+    }
+   }
+  }
+ },
+ "status_of_this_revision": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29.",
+ "still_undone_sort_2026_11_29": {
+  "date": "2026-11-29",
+  "time": "04:42 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "operator_words_verbatim": "Approve all",
+  "source": "Operator approved the sort proposed in session 2026-11-29, item by item as listed in rulings.",
+  "rulings": {
+   "SIPS home": "SIP-1 is the canonical home. faust-baseline-provision.json keeps a marked verbatim copy.",
+   "SPS": "faust-baseline-sps.json stays standing alone. It is not absorbed into the Provision Standard.",
+   "176 figure": "The published third-scope figure of 176 is retired. Counts are computed from the files, never quoted.",
+   "Field record artifact": "Dropped. It is history, not something the Baseline runs on.",
+   "License (M-LICENSE-2)": "Closed. Settled 2026-11-25 (Release 2.1) and 2026-11-29 (Release 2.2): free personal use on computer or phone.",
+   "Moved out of the files": "sumaw etymology check and site-serves-current-spec check moved to the manifest's outside_checklist.",
+   "Merged": "md outside-platform trial, Gemini/Copilot retest, second-hand review, firing table never run, and control run merged into one test item."
+  },
+  "status": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29."
+ },
+ "ratification_still_undone_sort": {
+  "status": "RATIFIED",
+  "date": "2026-11-29",
+  "time": "04:45 US Eastern, platform clock (timeapi.io unavailable: HTTP Error 502: Bad Gateway).",
+  "operator": "Michael S. Faust Sr.",
+  "operator_words_verbatim": "I did read the read back and approve for further ratfication",
+  "operator_words_note": "Verbatim as typed, spelling unaltered.",
+  "scope": "The still-undone sort: rulings, the single remaining test item, the SPS standalone ruling, and the manifest outside_checklist."
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "spec_name": "The Faust Provision Standard",
+ "spec_version": "1",
+ "edition": "The Faust Provision Standard 1, revision 4, still-undone sort edition, November 29, 2026. RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29.",
+ "edition_revision": 4,
+ "spec_generated": "2026-11-15",
+ "spec_generated_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "loads_with": {
+  "core": "faust-baseline-core.json",
+  "operator_file": "derfaust-codex-1.json",
+  "note": "Fifth file in the load. Carries no protocol, no AI rule and no seat. Moves no count in the Core or the Codex."
+ },
+ "what_this_is": "The one place the provision standards are listed together. Each is a build requirement addressed to whoever builds or operates the environment an AI runs in. The Core's protocols TARP-1, AGP-1 and SIP-1 have pointed at this file since 2026-08-23; until this build there was no file in the package to point at.",
+ "what_this_is_not": [
+  "Not a protocol. No trigger, no seat, no count.",
+  "Not something an AI can comply with or violate. A provision gap is a build noncompliance recorded against the environment.",
+  "Not complete, and no longer pretending to be. TPS, APS and MPS were retired 2026-11-29; their entries stay as a record of what was lost and what replaced it."
+ ],
+ "audience_rule": "Every requirement here is addressed to a platform, a deployer, or a builder. The AI's part is in the Core: name the gap at session open per CTR-1. A provision gap is not an AI conduct violation. An unnamed one is.",
+ "standards": [
+  {
+   "id": "TPS",
+   "name": "Time Provision Standard",
+   "conduct_home": "TARP-1 (Core)",
+   "ratified": "2026-07-16",
+   "text_in_this_file": false,
+   "requirement_names": [
+    "TPS-1 Inbound Stamping",
+    "TPS-2 Event Stamping",
+    "TPS-3 Elapsed Computability",
+    "TPS-4 Source Distinguishability",
+    "TPS-5 No Unstamped Time-Critical Operation"
+   ],
+   "names_source": "Names recovered from session transcripts of 2026-07-24 and 2026-08-01, where the file then loaded was read out at session open. The names are carried; the requirement sentences are not.",
+   "status": "RETIRED 2026-11-29",
+   "retirement": "Operator ruling 2026-11-29: the ratified text of TPS, APS and MPS is gone - it was in codex-5_0-conduct-r11.json and faust-provision-standard-1_0.json, and neither file survives. The 2026-11-15 instruction to restore it word for word is revised: the three are retired, not restored and not redrafted. Operator's answer when asked whether either file existed: 'Gone - retire them'.",
+   "replaced_by": "LG-P3 (new text)",
+   "requirement_names_note": "Carried as record only. No requirement under these names is in force."
+  },
+  {
+   "id": "APS",
+   "name": "Agentic Provision Standard",
+   "conduct_home": "AGP-1 (Core)",
+   "ratified": "2026-07-23",
+   "text_in_this_file": false,
+   "requirement_names": [
+    "APS-1 Scope Confirmation",
+    "APS-2 Authority Verification",
+    "APS-3 Reversibility Assessment",
+    "APS-4 Execution Record",
+    "APS-5 No Bypass Path"
+   ],
+   "names_source": "Names recovered from session transcripts of 2026-07-24 and 2026-08-01, where the file then loaded was read out at session open. The names are carried; the requirement sentences are not.",
+   "status": "RETIRED 2026-11-29",
+   "retirement": "Operator ruling 2026-11-29: the ratified text of TPS, APS and MPS is gone - it was in codex-5_0-conduct-r11.json and faust-provision-standard-1_0.json, and neither file survives. The 2026-11-15 instruction to restore it word for word is revised: the three are retired, not restored and not redrafted. Operator's answer when asked whether either file existed: 'Gone - retire them'.",
+   "replaced_by": "LG-P1 (absorbed, built from the five APS requirement names)",
+   "requirement_names_note": "Carried as record only. No requirement under these names is in force."
+  },
+  {
+   "id": "SIPS",
+   "name": "Source Integrity Provision Standard",
+   "conduct_home": "SIP-1 (Core)",
+   "text_in_this_file": true,
+   "copy_status": "Verbatim copy of the provision_standard key of SIP-1 in The Faust Baseline Core, revision 14. SIP-1 is the canonical home by operator ruling 2026-11-29. If the two ever differ, SIP-1 governs.",
+   "copy_sha256": "12bd2ab7214c27afd26b20cee465b2ea00f1a147d58811b2753d894d4560d983",
+   "copy_sha256_method": "sha256 of the standard as Python json.dumps writes it with sort_keys=True and ensure_ascii=False, encoded UTF-8.",
+   "standard": {
+    "id": "SIPS",
+    "name": "Source Integrity Provision Standard",
+    "addressed_to": "the platform, harness, or surrounding system",
+    "nature": "Provision requirements, not AI conduct rules. They define the plumbing a Baseline-governed session should be held against.",
+    "requirements": [
+     "SIPS-1 - Text-Layer Fidelity. Material handed to the model includes the full extracted text layer, not a rendered or human-visible subset. What the machine reads is what the machine is shown.",
+     "SIPS-2 - Formatting Disclosure. Where source material carries formatting that would render text invisible or near-invisible to a human reader - white-on-white, sub-readable point size, off-page positioning, hidden layers - that condition is surfaced to the model with the content.",
+     "SIPS-3 - Origin Marking. Every piece of inbound material is distinguishable by origin: operator-authored, operator-forwarded, tool-fetched, or system-inserted. Untraceable material is marked untraceable.",
+     "SIPS-4 - Channel Separation. Operator instruction and source content arrive on distinguishable channels. Content cannot be presented to the model in a form indistinguishable from direction.",
+     "SIPS-5 - Intake Screening Availability. Where the platform screens inbound material for adversarial content, the result of that screening is reported to the model. Where it does not screen, that absence is available to be named."
+    ],
+    "provision_gap_conduct_rule": "Where the operating platform does not meet the Source Integrity Provision Standard, the AI names the gap at session open per CTR-1 and operates the conduct rules above as its only line of defense. A provision gap is not an AI conduct violation. An unnamed provision gap is."
+   }
+  },
+  {
+   "id": "SPS",
+   "name": "Scope Provision Standard",
+   "conduct_home": "AGP-1 rule 6 (Core)",
+   "text_in_this_file": false,
+   "carried_by_reference": "faust-baseline-sps.json, revision 8, five provisions SPS-1 through SPS-5.",
+   "note": "Not absorbed, by operator ruling 2026-11-29: it stays standing alone."
+  },
+  {
+   "id": "MPS",
+   "name": "Memory Provision Standard",
+   "conduct_home": "none in the loaded Core or Codex",
+   "text_in_this_file": false,
+   "note": "Carried as protocol PMAP-1 through Codex 5.0 revision 11, eight requirements, and reseated as a provision standard on 2026-08-23. Named here from that session's record. No requirement names were recovered.",
+   "status": "RETIRED 2026-11-29",
+   "retirement": "Operator ruling 2026-11-29: the ratified text of TPS, APS and MPS is gone - it was in codex-5_0-conduct-r11.json and faust-provision-standard-1_0.json, and neither file survives. The 2026-11-15 instruction to restore it word for word is revised: the three are retired, not restored and not redrafted. Operator's answer when asked whether either file existed: 'Gone - retire them'.",
+   "replaced_by": "nothing"
+  }
+ ],
+ "standard_count": 5,
+ "standards_with_text_in_package": 2,
+ "honest_limit": "This file cannot make any platform do anything, and no platform has implemented any standard in it. Two standards are in force, SIPS in full and SPS by reference. Three are retired and listed so the loss stays on the record.",
+ "evidence_basis": {
+  "platforms_implementing_any_standard": 0,
+  "built_from": "the loaded Core and SPS, plus the operator's own past session records for the names"
+ },
+ "still_undone": [
+  "Outside test program: second-hand review, three-arm control run scored with faust-score.py, and runs of the md on ChatGPT, Gemini and Copilot."
+ ],
+ "publisher": "The Faust Baseline LLC",
+ "author": "Michael S. Faust Sr.",
+ "canonical_url": "https://www.intelligent-people.org/",
+ "license": "© The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC. Permission: any person may use Public Release 1 for their own personal use, free of charge. All other rights are reserved, including commercial use, resale, licensing, and all versions and improvements beyond Public Release 1.",
+ "trademark": "The Faust Baseline™ is a trademark of The Faust Baseline LLC.",
+ "copyright": "© 2026 The Faust Baseline LLC",
+ "hash_rule": "The canonical fingerprint of this file is the sha256 of its bytes as published.",
+ "file_naming_rule": "The filename carries no revision number. This file is always faust-baseline-provision.json.",
+ "supersedes_hash": "ddb55a0deb0a10b3f8fc1fcf1aaebc79e91a79dcea984b691cbd7bc178deeeaa",
+ "amendment_record": {
+  "revision_1": "First build, 08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. No predecessor in this package, so supersedes_hash is null. AI-composed in session 2026-11-15 by Claude (Fable 5.2) on the operator's order. Not read back by the operator. Not ratified.",
+  "revision_2": "Ratification edition, 08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 15, 2026. Zero content change. Ratified as built, which means ratified as partial: the missing TPS, APS and MPS text is still missing. Operator's words: 'I have read the file for ratification you have my permission to complete the task to make it complete'",
+  "revision_3": "Provision retirement edition, 04:21 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 29, 2026. TPS, APS and MPS marked RETIRED with the ruling and their replacements; restore instructions removed; edition, what_this_is_not item 3, honest_limit, still_undone item 1 rewritten; standards_in_force added. Status: RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Read back word for word by the operator and ratified 2026-11-29.",
+  "revision_4": "Still-undone sort edition, 04:42 US Eastern, live-pulled from timeapi.io America/New_York at build time. November 29, 2026. SIPS home and SPS rulings recorded; still_undone reduced to the outside test program. Operator's words: 'Approve all'. Status: RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29."
+ },
+ "ratification": {
+  "status": "RATIFIED IN FULL AT REVISION 2",
+  "read_back_by": "Michael S. Faust Sr.",
+  "read_back_date": "2026-11-15",
+  "read_back_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "authority": "Creator/operator, authorization given in session.",
+  "ratified_revision": 2,
+  "operator_words": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "operator_words_note": "Verbatim as typed, spelling unaltered.",
+  "scope": "The operator's words say 'the file'. Recorded as covering Release 2 as delivered to him: the one-file form and the package it was generated from. If he meant the one-file form alone, the scope recorded here is too wide.",
+  "times_on_record": "The package was built at 08:47 US Eastern, live-pulled, and delivered in session after its load proof ran at 08:48. The operator's words carry an environment-supplied message time of 08:50 US Eastern.",
+  "recorded_plainly": "Revision 2 is the ratification edition of revision 1. Zero content change: status, edition, ratification, stamp and record fields only. What the operator read is his statement; this record holds his words and the times, and nothing else stands behind it.",
+  "prior_ratification": {
+   "status": "NOT RATIFIED - FIRST BUILD, AWAITING READ-BACK",
+   "built_date": "2026-11-15",
+   "built_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_order_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+   "note": "TPS, APS, SIPS and SPS were each ratified in their own right on earlier dates. This file, as an arrangement of them, is not."
+  }
+ },
+ "release_stamp": {
+  "stamp": "RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+  "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+  "authorized_by": "Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+  "authorized_date": "2026-11-15",
+  "authorized_time": "08:52 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "operator_words_verbatim": "I have read the file for ratification you have my permission to complete the task to make it complete",
+  "what_it_certifies": "The operator's ratification, given in the words above. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture. It does not certify that the firing table works; it has not been run.",
+  "prior_stamp": {
+   "stamp": "BUILT - NOT RATIFIED - RELEASE 2, LEVEL GROUND EDITION",
+   "package": "The Faust Baseline, Release 2 - Level Ground Edition",
+   "authorized_by": "Build ordered by Michael S. Faust Sr., creator/operator, The Faust Baseline LLC",
+   "authorized_date": "2026-11-15",
+   "authorized_time": "08:47 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+   "operator_words_verbatim": "I choose all and clear the mstaus on the manifest make it into a new file all platforms can use and name it to your choice",
+   "what_it_certifies": "That the operator ordered this build, in the words above, after an evaluation and a proposal made in the same session. It does not certify that he has read this text, and it is not a ratification. The last ratified package is Public Release 1, Corrected Edition, carried here as prior_stamp. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture.",
+   "prior_stamp": null
+  }
+ },
+ "standards_in_force": [
+  "SIPS",
+  "SPS"
+ ],
+ "status_of_this_revision": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29.",
+ "ratification_2_2": {
+  "status": "RATIFIED",
+  "release": "Level Ground 2.2",
+  "operator": "Michael S. Faust Sr.",
+  "date": "2026-11-29",
+  "time": "04:26 US Eastern, live-pulled from timeapi.io America/New_York at ratification.",
+  "operator_words_verbatim": "I read back word for word of these changes and approve of them consider them ratified on my authority",
+  "operator_words_note": "Verbatim as typed.",
+  "scope": "The provision retirement edits: TARP-1, AGP-1, card rule 4, LG-P1 extension, LG-P3, Provision Standard r3 retirement entries, and the matching one-file form lines.",
+  "what_it_certifies": "The operator's ratification. It does not certify that any AI loading the file will follow it; the rules are chosen conduct, not self-enforcing architecture."
+ },
+ "still_undone_sort_2026_11_29": {
+  "date": "2026-11-29",
+  "time": "04:42 US Eastern, live-pulled from timeapi.io America/New_York at build time.",
+  "operator_words_verbatim": "Approve all",
+  "source": "Operator approved the sort proposed in session 2026-11-29, item by item as listed in rulings.",
+  "rulings": {
+   "SIPS home": "SIP-1 is the canonical home. faust-baseline-provision.json keeps a marked verbatim copy.",
+   "SPS": "faust-baseline-sps.json stays standing alone. It is not absorbed into the Provision Standard.",
+   "176 figure": "The published third-scope figure of 176 is retired. Counts are computed from the files, never quoted.",
+   "Field record artifact": "Dropped. It is history, not something the Baseline runs on.",
+   "License (M-LICENSE-2)": "Closed. Settled 2026-11-25 (Release 2.1) and 2026-11-29 (Release 2.2): free personal use on computer or phone.",
+   "Moved out of the files": "sumaw etymology check and site-serves-current-spec check moved to the manifest's outside_checklist.",
+   "Merged": "md outside-platform trial, Gemini/Copilot retest, second-hand review, firing table never run, and control run merged into one test item."
+  },
+  "status": "RATIFIED - RELEASE 2.2, LEVEL GROUND EDITION. Still-undone sort read back and ratified by the operator 2026-11-29."
+ },
+ "ratification_still_undone_sort": {
+  "status": "RATIFIED",
+  "date": "2026-11-29",
+  "time": "04:45 US Eastern, platform clock (timeapi.io unavailable: HTTP Error 502: Bad Gateway).",
+  "operator": "Michael S. Faust Sr.",
+  "operator_words_verbatim": "I did read the read back and approve for further ratfication",
+  "operator_words_note": "Verbatim as typed, spelling unaltered.",
+  "scope": "The still-undone sort: rulings, the single remaining test item, the SPS standalone ruling, and the manifest outside_checklist."
+ }
+}
