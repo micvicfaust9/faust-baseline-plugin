@@ -1,6 +1,6 @@
 {
   "name": "faust-baseline",
-  "version": "2.4.5",
+  "version": "2.4.6",
   "description": "The Faust Baseline, Release 2.4 - Level Ground Edition. A written conduct standard for one person and one AI in one session. Run the open to load the ratified stack, prove the load from the files, and hold it as the working default for the session. Directory edition: ships no code; the AI computes the load proof from the files.",
   "author": {
     "name": "Michael S Faust Sr.",
@@ -14,6 +14,5 @@
     "faust baseline",
     "drift",
     "verification"
-  ],
-  "icon": ".claude-plugin/icon.png"
+  ]
 }
