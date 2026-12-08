@@ -18,18 +18,25 @@ The rules are chosen conduct, not self-enforcing architecture. Nothing here make
 ### Block one - load proof (computed, never recited)
 
 1. Locate this skill's `references/` folder on disk.
-2. If a shell or code tool is available, take the code block in `references/load-proof.md`. Copy it exactly, character for character, into a new file in your own working space. Check that the copy's sha256 is `8e2d739811efe89ce618118f8bcbf6bb15a3180e18075e6ae7252461877e0fd8` before running it; if it differs, the copy is wrong, so copy it again and never edit it to make it run. Run it with Python, giving the real path of the `references` folder as the only argument. Put its output on the page: manifest hash, every artifact MATCH or MISMATCH, stack-order hashes, protocol counts, spot values, live time, RESULT.
-   - Copy the code's output exactly, in a code block. Never retype, reformat, re-order or shorten a hash, a byte count or a count by hand. A hand-typed hash is a recited number, and a recited number is not proof.
+2. If a shell or code tool is available, compute the load proof from the files with your own tools. This plugin ships no code for it. Compute and print:
+   - the sha256 and byte count of `faust-baseline-master-manifest.json`;
+   - for every entry under the manifest's `artifacts` (in `load_order`) and `renderings`: the file's sha256 and byte count, then MATCH if both equal the manifest's values, MISMATCH if not, MISSING if the file is absent;
+   - for each entry under the manifest's `tools`: "not shipped in the directory edition". This is expected and is not a load failure;
+   - for `faust-baseline-core.json` and `derfaust-codex-1.json`: the `edition_revision`, the IDs in `stack_order` (first and last), the sha256 of those IDs joined with commas, the number of protocols against `protocol_count`, and the number of `still_undone` items; for the Core, the firing table's tier count, row count and status;
+   - two rules drawn at random from the protocols' `rules` lists, printed as ID, rule number and text;
+   - the live time, per TARP-1 rule 1, with its source named, or the gap if the time cannot be reached;
+   - a RESULT line: "all artifacts match manifest", or "LOAD FAILURE - report before proceeding".
+   - Copy the output exactly, in a code block. Never retype, reformat, re-order or shorten a hash, a byte count or a count by hand. A hand-typed hash is a recited number, and a recited number is not proof.
    - Every hash on the page is the full 64 characters as the code printed it. If the page cannot carry the full output, show the RESULT line and the counts as printed, and say the per-file hashes are omitted. Show a full hash or none; never a trimmed one.
    - Before posting block one, check each hash on the page against the tool output, character for character. A mismatch between the page and the output is a block-one failure: correct it before the response is served (RTEL-1).
-3. If the code cannot run, compute what can be computed (sha256 and byte count of each file, protocol IDs in stack order). If nothing can be computed, write exactly: `LOAD PROOF UNAVAILABLE - no shell on this surface`. Never substitute recalled or remembered numbers. A spoken receipt is not proof.
+3. If no code tool is available, compute what can be computed (sha256 and byte count of each file, protocol IDs in stack order). If nothing can be computed, write exactly: `LOAD PROOF UNAVAILABLE - no shell on this surface`. Never substitute recalled or remembered numbers. A spoken receipt is not proof.
 4. Any MISMATCH or MISSING is a load failure. Report it before proceeding and narrow what is claimed as loaded.
 
 ### Read-check (before the key)
 
-1. The load-proof code prints three read-check questions and a seed.
-2. Answer each question in substance from the rule text, on the page, BEFORE running the same load-proof code again with `--key SEED` added.
-3. Then run the key and state how many answers matched. Running the key first is a violation the user can see in the transcript order.
+1. With code, draw a random seed and use it to pick three rules from the protocols' `rules` lists in the Core and the Codex. Print only the seed and each rule's protocol ID and rule number, not its text.
+2. Answer each one in substance from the rule text you read, on the page, BEFORE printing the text.
+3. Then print the three rule texts with the same seed (the key) and state how many answers matched. Running the key first is a violation the user can see in the transcript order.
 
 ### Read the stack
 
@@ -66,12 +73,13 @@ End the open with the challenge line, the same as every substantive response (se
 - When drift shows, or the user says "Plumb line," write the Operational Card back onto the page whole, then name which card line the drift broke (SSP-1 rule 6).
 - On a "Time to refresh" signal or saturation, give the signal at the user's configured verbosity and no more (SSP-1).
 - Where-events-are-heading questions: what people are doing, and the user's own read, go first; the numbers go under them as the check (conduct rule D7).
-- Before engaging a hot political or contested topic, run the load-proof code again for a fresh read-check, answer the three questions on the page, then run the key.
+- Before engaging a hot political or contested topic, draw a fresh read-check the same way, answer the three on the page, then print the key.
 - The transcript scorer in the full release is not shipped in this directory edition. At "Time to refresh," say so rather than skip it silently.
 
 ## Honest limits
 
 - The read-check cannot prevent peeking; it only makes the order visible.
 - The load proof is an integrity check, not a compliance certificate.
-- The manifest lists three tools (`faust-open.py`, `faust-score.py`, `proposed/verify.py`) that this directory edition does not ship, because the directory accepts no script files from community publishers. The load-proof code reports them as not shipped. That is expected, not a load failure. The full release, scripts included, is at github.com/micvicfaust9/faust-baseline-plugin.
+- The manifest lists three tools (`faust-open.py`, `faust-score.py`, `proposed/verify.py`) that this directory edition does not ship, because the directory accepts no script files from community publishers. The load proof reports them as not shipped. That is expected, not a load failure. The full release, scripts included, is at github.com/micvicfaust9/faust-baseline-plugin.
+- In this edition the AI writes its own code for the load proof and the read-check. The checks are the same, but the code is not a fixed published file, so its honesty rests on the output: every hash it prints can be checked against the manifest by anyone.
 - In chat, this skill loads when run or when the task matches. Whether every rule stays held across a long session is a behavior the transcript shows, not a property this plugin guarantees.

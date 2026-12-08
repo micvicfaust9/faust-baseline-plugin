@@ -10,9 +10,7 @@ Start a conversation and run `/faust-baseline:open`, or say "open the Baseline."
 
 - `skills/open/SKILL.md` - the open procedure.
 - `skills/open/references/` - the ratified Release 2.4 rule files as published: Core, DerFaust Codex-1, Legend, SPS, Provision, Conduct Layer Template, master manifest, the Level Ground one-file form, and the operational layer.
-- `skills/open/references/load-proof.md` - the load-proof check, carried as text. Its code block has sha256 `8e2d739811efe89ce618118f8bcbf6bb15a3180e18075e6ae7252461877e0fd8`, so anyone can check that the code Claude runs is the published code.
-
-This is the directory edition. The Claude directory accepts no script files from community publishers, so the release's three Python tools are not in this folder; their checks are carried in `load-proof.md`. The full release with its scripts is in the same repository, in the `fb-upload/faust-baseline` folder.
+This is the directory edition. It ships no code. The release's three Python tools are not in this folder; the open describes the same checks, and the AI computes them with its own tools against the master manifest, so every hash it prints can be checked by anyone. The full release with its scripts is in the same repository, in the `fb-upload/faust-baseline` folder.
 
 ## What it is not
 
@@ -20,7 +18,7 @@ Not a lock and not a certificate. The rules are chosen conduct, not self-enforci
 
 ## Data and privacy
 
-The plugin stores nothing and sends nothing anywhere. The load-proof code makes one network request, to timeapi.io, for the current US Eastern time. No user data is collected or shared.
+The plugin stores nothing and sends nothing anywhere. At the open, the AI reads the current US Eastern time from timeapi.io when it can reach the network. No user data is collected or shared.
 
 ## License
 
