@@ -1,5 +1,7 @@
 # The Faust Baseline - Release 2.4, Level Ground Edition (plugin)
 
+**This plugin bundles Release 2.4.** For the standalone Release 2.6 Red Letters edition, see the [free download page](https://www.intelligent-people.org/free-file/). To compare sessions, try the [five-message test](https://github.com/micvicfaust9/Faust-Baseline/blob/main/FIELD-TEST.md).
+
 A written conduct standard for one person and one AI in one session - session governance. The plugin carries the ratified Release 2.4 files unchanged and one skill, `open`, that loads them, proves the load from the files, and holds the stack as the working default for the session.
 
 ## Use
@@ -18,7 +20,7 @@ Not a lock and not a certificate. The rules are chosen conduct, not self-enforci
 
 ## Data and privacy
 
-The plugin stores nothing and sends nothing anywhere. The open script makes one network request, to timeapi.io, for the current US Eastern time. No user data is collected or shared.
+The [opening script](fb-upload/faust-baseline/skills/open/references/faust-open.py) requests Eastern time from timeapi.io. The request specifies America/New_York. It does not include the conversation or the contents of your files.
 
 ## License
 
@@ -34,7 +36,7 @@ Publisher: The Faust Baseline LLC - Michael S Faust Sr. - https://www.intelligen
 
 ## Add it to Claude
 
-In Claude (paid plan): Customize > Plugins > Add > Add marketplace, then enter this repository. Or download the plugin folder, zip it, and use Add > Upload plugin. In Claude Code:
+In Claude (paid plan): Customize > Plugins > Add > Add marketplace, then enter this repository. Or download the [plugin folder](fb-upload/faust-baseline), zip it, and use Add > Upload plugin. In Claude Code:
 
     /plugin marketplace add micvicfaust9/faust-baseline-plugin
     /plugin install faust-baseline@faust-baseline
